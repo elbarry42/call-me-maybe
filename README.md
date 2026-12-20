@@ -2,6 +2,12 @@
 
 # Call Me Maybe
 
+<div align="center">
+
+![42 Badge](https://github.com/elbarry42/elbarry42/blob/main/42_badges/call_me_maybee.png)
+
+</div>
+
 ## Description
 
 **Call Me Maybe** is a function-calling project developed as part of the 42 curriculum.
